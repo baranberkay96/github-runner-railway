@@ -1,4 +1,4 @@
-# TEMPLATE: GitHub Actions Self-Hosted Runner 2.338 (Ubuntu 24.04)
+# TEMPLATE: GitHub Actions Self-Hosted Runner (Ubuntu 24.04)
 
 Composer spec. `template.json` is the machine-readable copy.
 
